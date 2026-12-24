@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr"><base href="../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panateria — La maison</title>
+<link rel="stylesheet" href="style.css?v=13">
+<header id="accueil"><a class="brand" href="./"><svg viewBox="0 0 42 56" width="38" fill="currentColor"><path d="M5 51Q24 34 31 16Q24 38 7 54M30 18Q25 9 36 2Q37 12 30 18M26 26Q17 20 21 9Q29 15 26 26M26 28Q31 18 42 19Q38 28 26 28M19 36Q10 30 13 19Q21 25 19 36M19 38Q25 28 36 31Q30 39 19 38M11 45Q1 40 4 29Q12 34 11 45M11 47Q19 39 29 43Q21 50 11 47"/></svg>Panateria</a>
+<nav><a href="./">Accueil</a><a href="./boutique/">Nos produits</a><a href="./maison/">La maison</a><a href="./venir/">Nous trouver</a></nav>
+<button id="bag"><svg viewBox="0 0 24 24"><path d="M4 7h16l1 14H3ZM9 10V6a3 3 0 0 1 6 0v4"/></svg>Panier <b id="count">0</b></button>
+<button id="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false" aria-haspopup="dialog"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></header>
+<main><section id="maison" aria-labelledby="house-title">
+ <div class="house-cover">
+  <img src="fournil.jpg" fetchpriority="high" alt="Des mains façonnent un pâton sur un plan de travail fariné">
+  <div>
+   <small>Nice · Borriglione</small>
+   <h1 id="house-title">La maison<br><i>Panateria</i></h1>
+   <p>Boulangerie et pâtisserie artisanale au 91 avenue Alfred Borriglione, à Nice.</p>
+  </div>
+ </div>
+ <div class="chapter">
+  <figure><img src="feuilletage.jpg" alt="Triangles de pâte feuilletée et croissants roulés avant la cuisson"></figure>
+  <div>
+   <small>Au fournil</small>
+   <h2>Le premier <i>croissant</i><br>du matin</h2>
+   <p>Il suffit de le rompre en deux pour voir le travail du feuilletage. Sous la croûte dorée, les fines couches de pâte et de beurre ont laissé place à une mie légère, pleine d’alvéoles.</p>
+   <p>À côté des viennoiseries, la tourte de seigle au levain se reconnaît à sa croûte farinée et à sa mie plus dense, légèrement acidulée.</p>
+   <a class="cta" href="./boutique/">Découvrir nos produits</a>
+  </div>
+ </div>
+ <div class="chapter sweets">
+  <figure><img loading="lazy" src="meringue.jpg" alt="Décoration d’une tarte au citron à la poche à douille"></figure>
+  <div>
+   <small>À la pâtisserie</small>
+   <h2>La dernière touche<br><i>de meringue</i></h2>
+   <p>Sur la tarte au citron, chaque vague de meringue adoucit l’acidité de la crème. Un peu plus loin dans la vitrine, le glaçage de l’éclair laisse deviner la richesse du chocolat.</p>
+   <p>À l’approche des fêtes, les bûches prennent le relais. Poire et vanille, marron et mandarine, coco et passion… À chacun sa part.</p>
+   <a class="house-link" href="https://www.instagram.com/la_panateria06/">Voir nos créations sur Instagram</a>
+  </div>
+ </div>
+ <div class="house-end">
+  <small>À Nice</small>
+  <h2>On se retrouve <i>en boutique ?</i></h2>
+  <p>Pour le pain du jour, une commande à retirer ou une pièce montée à imaginer ensemble, poussez la porte du 91 avenue Alfred Borriglione.</p>
+  <a class="cta" href="./venir/">Nous trouver</a>
+ </div>
+</section>
+</main><footer class="bottom"><a href="./">Panateria</a><a href="./venir/">91 avenue Alfred Borriglione, Nice</a><a href="https://www.instagram.com/la_panateria06/">Instagram</a></footer><dialog><button id="close" aria-label="Fermer">×</button><div id="panel"></div></dialog>
+<dialog id="navigation" aria-label="Menu principal"><div class="drawer-inner">
+ <div class="drawer-heading"><span>Menu</span><button aria-label="Fermer le menu" autofocus><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+ <nav><a href="./">Accueil</a><a href="./boutique/">Nos produits</a><a href="./maison/">La maison</a><a href="./venir/">Nous trouver</a></nav>
+ <div class="drawer-bottom"><a class="cta" href="./boutique/">Préparer ma commande</a><a href="tel:+33493846276">Appeler le 04 93 84 62 76</a></div>
+ </div></dialog>
+<script type="module" src="app.js?v=13"></script></html>

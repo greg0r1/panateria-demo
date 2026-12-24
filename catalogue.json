@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "nom": "Tourte de seigle",
+    "categorie": "Pains",
+    "prixCentimes": 480,
+    "image": "0.jpg",
+    "description": "Une croûte farinée et une mie dense, avec la pointe acidulée du levain. À trancher pour accompagner un plateau de fromages."
+  },
+  {
+    "id": 2,
+    "nom": "Croissant pur beurre",
+    "categorie": "Viennoiseries",
+    "prixCentimes": 140,
+    "image": "1.jpg",
+    "description": "Sous sa croûte dorée, le feuilletage pur beurre laisse place à un cœur tendre. À déguster au petit déjeuner, nature ou avec une touche de confiture."
+  },
+  {
+    "id": 3,
+    "nom": "Tarte citron meringuée",
+    "categorie": "Pâtisseries",
+    "prixCentimes": 2400,
+    "image": "2.jpg",
+    "description": "Une crème citron acidulée sur une pâte croustillante, sous des vagues de meringue dorée. Une tarte à partager au dessert."
+  },
+  {
+    "id": 4,
+    "nom": "Éclair au chocolat",
+    "categorie": "Pâtisseries",
+    "prixCentimes": 420,
+    "image": "3.jpg",
+    "description": "Une pâte à choux allongée, une crème au chocolat et un glaçage brillant parsemé d’éclats croquants. Un dessert individuel pour le goûter."
+  }
+]

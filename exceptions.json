@@ -1,0 +1,7 @@
+[
+  {"date":"2026-12-25","type":"FERIE","motif":"Noël","horaires":null},
+  {"date":"2026-12-28","type":"EXCEPTION","motif":"Ouverture de fin d’année","horaires":{"debut":"08:00","fin":"12:00"}},
+  {"date":"2026-12-29","type":"EXCEPTION","motif":"Maintenance du four","horaires":null},
+  {"date":"2026-12-31","type":"EXCEPTION","motif":"Réveillon","horaires":{"debut":"07:00","fin":"14:00"}},
+  {"date":"2027-01-01","type":"FERIE","motif":"Jour de l’an","horaires":null}
+]
